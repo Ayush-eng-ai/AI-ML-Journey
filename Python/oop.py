@@ -111,11 +111,18 @@ print(dog.speak())  # Output: Woof!
 print(cat.speak())  # Output: Meow!
 
 '''4. Abstraction
+
+    In one  Line  Defination of Abstraction: Hiding the implementation details and showing only the functionality.
+
     Abstraction is the concept of hiding the complex implementation details and showing only the essential features of an object. It allows you to focus on what an object does instead of how it does it.
     In Python, abstraction can be achieved using abstract classes and methods from the abc module.
     '''
 #Example of Abstraction
 from abc import ABC, abstractmethod
+# what is abc 
+    # In one line definition: abc stands for Abstract Base Classes. It is a module in Python that provides the infrastructure for defining abstract base classes.
+    
+# ABC & abstractmethod are used to create abstract base classes and define abstract methods that must be implemented by subclasses.
 
 class Shape(ABC):
     @abstractmethod
